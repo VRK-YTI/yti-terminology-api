@@ -10,9 +10,7 @@
       "must": [
         {
           "terms": {
-            "status": [
-              "VALID"
-            ]
+          "status": ["VALID"]
           }
         },
         {
@@ -27,11 +25,8 @@
   },
   "size": 100,
   "sort": [
-    {
-      "label.fi.sortKey": {
-        "order": "asc",
-        "unmapped_type": "keyword"
-      }
-    }
+    { "label.fi.sortKey": { "order": "asc", "unmapped_type": "keyword" } },
+    { "label.en.sortKey": { "order": "asc", "unmapped_type": "keyword" } },
+    { "id": { "order": "asc" } }
   ]
 }
